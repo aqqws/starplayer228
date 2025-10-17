@@ -1,0 +1,42 @@
+{
+    "playerok": {
+        "api": {
+            "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxZWY2ZTFhNC0zMDFlLTZmMjAtNDYxMS1hYWM1MjRhYjc4ZWYiLCJpZGVudGl0eSI6IjFmMGE4N2VmLWQ0MTAtNmQ5MC1mNzI4LThmYjNiOTE3OGFlMyIsInJvbGUiOiJVU0VSIiwidiI6MSwiaWF0IjoxNzYwNzExMTM4LCJleHAiOjE3OTIyNDcxMzh9.7iMBtV1u_A2LJW7Bfw9AffILoNmBy9R0rfzGgHLgR6E",
+            "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36 OPR/122.0.0.0 (Edition Yx GX)",
+            "proxy": "",
+            "requests_timeout": 30,
+            "listener_requests_delay": 4
+        },
+        "bot": {
+            "messages_watermark_enabled": false,
+            "messages_watermark": "©️ 𝗣𝗹𝗮𝘆𝗲𝗿𝗼𝗸 𝗨𝗻𝗶𝘃𝗲𝗿𝘀𝗮𝗹",
+            "read_chat_before_sending_message_enabled": true,
+            "first_message_enabled": true,
+            "custom_commands_enabled": false,
+            "auto_deliveries_enabled": false,
+            "auto_restore_items_enabled": false,
+            "auto_restore_items_priority_status": "DEFAULT",
+            "auto_complete_deals_enabled": false,
+            "tg_logging_enabled": true,
+            "tg_logging_chat_id": "",
+            "tg_logging_events": {
+                "new_user_message": true,
+                "new_system_message": true,
+                "new_deal": true,
+                "new_problem": true,
+                "deal_status_changed": true
+            }
+        }
+    },
+    "telegram": {
+        "api": {
+            "token": "8109913505:AAE_qXh3aabpbTJum4gGfbQAfvCvEcBz1fU"
+        },
+        "bot": {
+            "password": "83Ht16FC",
+            "signed_users": [
+                1281307290
+            ]
+        }
+    }
+}
